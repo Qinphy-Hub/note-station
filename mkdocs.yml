@@ -68,6 +68,9 @@ nav:
     - 生育制度: Part1/birth.md
   - 我的创作:
     - Part2/index.md
+    - 我们的故事: 
+      - Part2/OurStories/index.md
+      - 最遥远的记忆: Part2/OurStories/firstMemory.md
   - 数学基础: 
     - Part3/index.md
     - 线性代数: 
@@ -93,11 +96,16 @@ nav:
     - 排队论:
       - Part4/Queue/index.md
       - 导论: Part4/Queue/section1.md
+    - 鲁棒优化:
+      - Part4/Robust/index.md
   - 人工智能:
     - Part5/index.md
   - 交通运输:
     - Part6/index.md
     - 用户均衡: Part6/UE.md
+  - 电力电网:
+    - Part7/index.md
+    - 最优潮流(OPF): Part7/OPF/index.md
 # ====================== end =======================
 
 extra:

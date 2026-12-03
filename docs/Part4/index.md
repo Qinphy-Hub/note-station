@@ -11,3 +11,4 @@
 * 最优化方法。
 * [分解方法](./Decomposition/index.md)。
 * [排队论](./Queue/index.md)。
+* [鲁棒优化](./Robust/index.md)
