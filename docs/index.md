@@ -1,6 +1,7 @@
 # 欢迎来到秦菲Qinphy的小站(测试版)
 
 !!! example "近期更新"
+    1. 2026.12.05：[魏征，魏征！](./Part2/OurStories/mirror.md)
     2. 2026.12.03：[最遥远的记忆-创作](./Part2/OurStories/firstMemory.md)
     1. 2026.06.23：[鲁棒优化-导论](./Part4/Robust/index.md)
     2. 2026.04.26：[生育制度-札记](./Part1/birth.md)
@@ -9,9 +10,6 @@
     2. 2026.03.17：[无人生还-札记](./Part1/nooneservive.md)
     1. 2026.03.12：[在细雨中呼喊-札记](./Part1/callinrain.md)
     2. 2026.03.07：[彼得·卡门青德-札记](./Part1/Hesse/peter.md)
-    2. 2026.03.06：[人生海海-札记](./Part1/lifesea.md)
-    2. 2026.02.25：[Benders分解](./Part4/Decomposition/section2.md)
-    2. 2026.02.23：[精神与爱欲-札记](./Part1/Hesse/goldmund.md)
 
 ## 关于我
 
